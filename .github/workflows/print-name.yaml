@@ -1,15 +1,15 @@
 name: print-name
 
-on:    
+on:
   push:
-      branches:
-              -  main
+    branches:
+      - main
 
 jobs:
-    print-message:
-                 runs-on: ubuntu-latest
-                 steps:
-                      - name: Print message
-                        run: echo "Hello World!"
+  print-message:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print message
+        run: echo "Hello World!"
 
 
